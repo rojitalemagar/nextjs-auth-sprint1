@@ -121,6 +121,3 @@ No pages or code were copied from the reference repository.
 
 ----------------------------------------------------
 
-Author:
--------
-Name: AIZENXXX
